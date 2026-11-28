@@ -1,3 +1,3 @@
 <br/>
-hi, i'm delexo. i'm 19.
+hi, i'm delexo.
 <br/>
