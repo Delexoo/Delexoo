@@ -1,6 +1,6 @@
 # Read (Delexoo)
 
-<img align="right" src="https://metrics.lecoq.io/Delexoo" alt="Metrics" width="400">
+<img align="right" src="/github-metrics.svg" alt="Metrics" width="400">
 
 ### Main Projects
 
