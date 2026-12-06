@@ -1,1 +1,1 @@
-<img align="right" src="/github-metrics.svg" alt="Metrics" width="400">
+<img align="left" src="/github-metrics.svg" alt="Metrics" width="400">
