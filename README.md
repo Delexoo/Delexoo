@@ -7,4 +7,4 @@
 - **[OrbINT](https://orbint.net/)**
 - **[freeuniversitytools](https://github.com/Delexoo/freeuniversitytools)**
 - **[MusicWidget](https://github.com/Delexoo/MusicWidget)**
-- **[moonrise.](https://github.com/Delexoo/GitReplay](https://trymoonrise.com/)**
+- **[moonrise.](https://trymoonrise.com/)**
